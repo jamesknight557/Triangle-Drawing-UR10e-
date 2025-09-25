@@ -3,14 +3,22 @@ This is a Python project for controlling a Universal Robots (UR) robotic arm to 
 
 Features
 PLY File Selection: Choose from available PLY files containing 3D point cloud data.
+
 Colour Filtering: Select points by colour (yellow, green, blue, red) using customizable color masks.
+
 Side Selection: Choose which side (left or right) for triangle drawing orientation.
+
 Point Transformation: Convert scanner coordinates to robot coordinates with axis swapping.
+
 Alignment: Move the robot to alignment points for calibration.
+
 Optimized Path: Uses a nearest-neighbor algorithm to minimize travel distance between drawing points.
+
 Triangle Drawing: At each selected point, the robot draws a triangle with configurable orientation and size.
+
 Visualization: Plots selected and transformed points in 3D for verification.
-Requirements
+
+Requirements:
 Python 3.7+
 Open3D
 matplotlib
