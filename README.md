@@ -2,6 +2,10 @@
 This is a Python project for controlling a Universal Robots (UR) robotic arm to draw patterns based on 3D point cloud data from PLY files. The robot selects points by color, transforms them to its coordinate system, and draws triangles at each location, with optimized movement paths for efficiency.
 
 Features
+
+https://github.com/user-attachments/assets/7e1c1310-3a61-49e7-a8e2-8af7187914c7
+
+
 PLY File Selection: Choose from available PLY files containing 3D point cloud data.
 Color Filtering: Select points by color (yellow, green, blue, red) using customizable color masks.
 Side Selection: Choose which side (left or right) for triangle drawing orientation.
@@ -23,6 +27,10 @@ Place your PLY files in the project folder.
 Run Main.py:
 
 python [Main.py](http://_vscodecontentref_/1)
+
+https://github.com/user-attachments/assets/77857d57-7325-4e50-8359-6b5e1c941f43
+
+
 Follow the prompts to select a PLY file, color, and side.
 The robot will move to alignment points, then draw triangles at the selected colored points.
 Safety
